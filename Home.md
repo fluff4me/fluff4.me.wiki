@@ -1,1 +1,2 @@
-Welcome to the fluff4.me wiki!
+# fluff4.me API documentation
+Coming soon!
