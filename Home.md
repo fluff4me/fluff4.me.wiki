@@ -1,2 +1,2 @@
 # fluff4.me API documentation
-Coming soon!
+Coming ~~soon~~ at some point!
